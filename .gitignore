@@ -1,0 +1,15 @@
+# Build output
+target/
+
+# IDE and tool folders
+.vscode/
+.idea/
+.claude/
+*.iml
+
+# Local database credentials (copy db.properties.example)
+db.properties
+
+# Full dataset is not committed; only the sample is
+resources/*.csv
+!resources/sample_movies.csv

@@ -1,0 +1,5 @@
+# Copy this file to db.properties and fill in your connection details.
+# db.properties is ignored by git.
+db.url=jdbc:mariadb://localhost:3306/moviedb
+db.user=your_user
+db.password=your_password
